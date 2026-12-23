@@ -1,0 +1,2 @@
+# Optional. Only the LangGraph runner needs a third-party dependency.
+langgraph==1.2.17
